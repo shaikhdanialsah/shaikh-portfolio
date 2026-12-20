@@ -32,6 +32,10 @@ const experience = [
     company: 'Penril Datability',
     start: 'July 2025',
     end: 'Present',
+    highlights: [
+      'Integrated eKYC into the MYA app for Al Rajhi Bank.',
+      'Worked on the Credit Card Preferences module for Al Rajhi Bank.',
+    ],
     logo: '',
   },
   {
@@ -39,12 +43,14 @@ const experience = [
     company: 'Penril Datability',
     start: 'March 2025',
     end: 'June 2025',
+    highlights: ['Contributed to the internal HRM system at Penril Datability.'],
     logo: '',
   }
 ]
 
 const education = [
-  { program: 'Information Technology', institution: '', period: '' },
+  { program: 'Bachelor of Information Technology ', institution: 'Universiti Teknologi MARA Cawangan Perlis', period: '2022 - 2025', cgpa: '3.89' },
+  { program: 'Foundation in Science ', institution: 'Universiti Teknologi MARA Dengkil', period: '2020 - 2021', cgpa: '3.44' }
 ]
 
 const projects = [

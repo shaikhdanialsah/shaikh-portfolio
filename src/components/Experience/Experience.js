@@ -10,7 +10,7 @@ const Experience = () => {
       <h2 className='section__title'>Experience</h2>
 
       <ul className='experience__list'>
-        {experience.map(({ role, company, start, end, logo }) => (
+        {experience.map(({ role, company, start, end, logo, highlights }) => (
           <li key={`${company}-${role}`} className='experience__item'>
             <div className='experience__logo'>
               {logo ? (
@@ -23,9 +23,17 @@ const Experience = () => {
             <div className='experience__info'>
               <h3 className='experience__role'>{role}</h3>
               <p className='experience__company'>{company}</p>
+              {highlights?.length > 0 && (
+                <ul className='experience__highlights'>
+                  {highlights.map(highlight => <li key={highlight}>{highlight}</li>)}
+                </ul>
+              )}
             </div>
 
             <p className='experience__period'>
+              {end === 'Present' && (
+                <span className='experience__status'>Currently Working</span>
+              )}
               {start} &ndash; {end}
             </p>
           </li>

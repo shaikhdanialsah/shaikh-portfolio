@@ -48,10 +48,42 @@
   opacity: 0.75;
 }
 
+.experience__highlights {
+  margin-top: 0.5em;
+  padding-left: 1.25em;
+  list-style: disc;
+}
+
 .experience__period {
   white-space: nowrap;
   color: var(--clr-fg);
   opacity: 0.75;
+}
+
+.experience__status {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.experience__status::before {
+  content: '';
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 50%;
+  background: #197039;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .experience__status::before {
+    animation: experience-blink 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes experience-blink {
+  50% { opacity: 0.2; }
 }
 
 @media (max-width: 600px) {
