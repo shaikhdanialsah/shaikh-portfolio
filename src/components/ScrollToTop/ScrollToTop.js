@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import ArrowUpwardIcon from '@mui/icons-material/ArrowUpward'
+import { MdArrowUpward } from 'react-icons/md'
 import './ScrollToTop.css'
 
 const ScrollToTop = () => {
@@ -16,7 +16,7 @@ const ScrollToTop = () => {
   return isVisible ? (
     <div className='scroll-top'>
       <a href='#' aria-label='top'>
-        <ArrowUpwardIcon fontSize='large' />
+        <MdArrowUpward size={35} aria-hidden='true' />
       </a>
     </div>
   ) : null

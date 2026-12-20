@@ -1,8 +1,5 @@
 import { useContext, useRef, useState } from 'react'
-import Brightness2Icon from '@mui/icons-material/Brightness2'
-import WbSunnyRoundedIcon from '@mui/icons-material/WbSunnyRounded'
-import MenuIcon from '@mui/icons-material/Menu'
-import CloseIcon from '@mui/icons-material/Close'
+import { MdBrightness2, MdClose, MdMenu, MdWbSunny } from 'react-icons/md'
 import { ThemeContext } from '../../contexts/theme'
 import { education, experience, projects, skills } from '../../portfolio'
 import './Navbar.css'
@@ -58,7 +55,7 @@ const Navbar = () => {
           <span className='theme-slider'></span>
         </label>
         {" "}
-        {themeName === 'dark' ? <Brightness2Icon /> : <WbSunnyRoundedIcon style={{color:'#ac292e'}}/>}
+        {themeName === 'dark' ? <MdBrightness2 size={24} aria-hidden='true' /> : <MdWbSunny size={24} color='#ac292e' aria-hidden='true' />}
       </div>
 
       <button
@@ -70,7 +67,7 @@ const Navbar = () => {
         aria-expanded={showNavList}
         onClick={() => setShowNavList(open => !open)}
       >
-        {showNavList ? <CloseIcon /> : <MenuIcon />}
+        {showNavList ? <MdClose size={24} aria-hidden='true' /> : <MdMenu size={24} aria-hidden='true' />}
       </button>
 
     </nav>

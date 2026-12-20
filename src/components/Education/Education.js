@@ -1,4 +1,4 @@
-import SchoolOutlinedIcon from '@mui/icons-material/SchoolOutlined'
+import { MdOutlineSchool } from 'react-icons/md'
 import { education } from '../../portfolio'
 import RevealSection from '../RevealSection'
 import '../Experience/Experience.css'
@@ -12,7 +12,7 @@ const Education = () => {
       <ul className='experience__list'>
         {education.map(({ program, institution, period, cgpa }) => (
           <li key={`${institution}-${program}`} className='experience__item'>
-            <div className='experience__logo'><span><SchoolOutlinedIcon  /></span></div>
+            <div className='experience__logo'><span><MdOutlineSchool size={24} aria-hidden='true' /></span></div>
             <div>
               <h3 className='experience__role'>{program}</h3>
               {institution && <p className='experience__company'>{institution}</p>}

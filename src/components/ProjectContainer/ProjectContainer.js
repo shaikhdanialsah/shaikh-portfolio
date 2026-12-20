@@ -1,6 +1,6 @@
 import uniqid from 'uniqid'
-import GitHubIcon from '@mui/icons-material/GitHub'
-import LaunchIcon from '@mui/icons-material/Launch'
+import { FaGithub } from 'react-icons/fa'
+import { MdLaunch } from 'react-icons/md'
 import './ProjectContainer.css'
 
 const ProjectContainer = ({ project }) => (
@@ -24,7 +24,7 @@ const ProjectContainer = ({ project }) => (
         aria-label='source code'
         className='link link--icon'
       >
-        <GitHubIcon />
+        <FaGithub size={24} aria-hidden='true' />
       </a>
     )}
 
@@ -34,7 +34,7 @@ const ProjectContainer = ({ project }) => (
         aria-label='live preview'
         className='link link--icon'
       >
-        <LaunchIcon />
+        <MdLaunch size={24} aria-hidden='true' />
       </a>
     )}
   </div>

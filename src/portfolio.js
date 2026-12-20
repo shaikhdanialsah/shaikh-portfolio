@@ -1,5 +1,3 @@
-import GitHubIcon from '@mui/icons-material/GitHub';
-
 const header = {
   // all the properties are optional - can be left empty or deleted
   homepage: '#main',
@@ -10,10 +8,9 @@ const about = {
   // all the properties are optional - can be left empty or deleted
   name: 'Shaikh Danial',
   highlights: [
-    'Studied Information Technology',
     'Software engineer at Penril Datability',
-    'Builds web apps with React and Flask',
-    'Practical and detail-oriented',
+    'Works in mobile and web development (React and React Native)',
+    'Studied Information Technology',
   ],
   resume: 'https://drive.google.com/file/d/1JB1EGES05aQA1-rZEY_-a873_OhJZKoc/view',
   social: {
@@ -33,8 +30,9 @@ const experience = [
     start: 'July 2025',
     end: 'Present',
     highlights: [
-      'Integrated eKYC into the MYA app for Al Rajhi Bank.',
-      'Worked on the Credit Card Preferences module for Al Rajhi Bank.',
+      'Integrated eKYC into the MYA app for Al Rajhi Bank - mobile development',
+      'Worked on the Credit Card Preferences module for Al Rajhi Bank - mobile development',
+      'Worked on POC for monitoring system with Prometheus - web development',
     ],
     logo: '',
   },
@@ -43,7 +41,7 @@ const experience = [
     company: 'Penril Datability',
     start: 'March 2025',
     end: 'June 2025',
-    highlights: ['Contributed to the internal HRM system at Penril Datability.'],
+    highlights: ['Contributed to the internal HRM system at Penril Datability - web development.'],
     logo: '',
   }
 ]
@@ -58,7 +56,7 @@ const projects = [
     name: 'AniRec+',
     description:
       'This is a platform to get anime recommendation and visualize anime data',
-    stack: ['React', 'Flask', 'Data Visualization', 'PostgreSQL', 'Scikit-learn', 'Vercel', 'Restful-API'],
+    stack: ['React', 'Flask', 'Data Visualization', 'Restful-API'],
     sourceCode: 'https://github.com/shaikhdanialsah/Anirec-Frontend',
     livePreview: 'https://anirec.vercel.app/',
   },
@@ -73,7 +71,7 @@ const projects = [
     name: 'Shoppink',
     description:
       'A web application that sells electronic items online',
-    stack: ['PHP', 'MySQL', 'Javascript', 'HTML'],
+    stack: ['PHP', 'Javascript', 'HTML'],
     sourceCode: 'https://github.com/shaikhdanialsah',
     livePreview: 'http://shoppink.infinityfreeapp.com/shoppink/index.php',
   },
@@ -81,10 +79,12 @@ const projects = [
 
 const skills = [
   <span>JavaScript</span>,
+  <span>TypeScript</span>,
   <span>React</span>,
+  <span>React Native</span>,
   <span>Python</span>,
   <span>Flask</span>,
-  <span>Java</span>
+  <span>Java</span>,
 ]
 
 const contact = {
