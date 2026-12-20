@@ -58,7 +58,7 @@ const Navbar = () => {
           <span className='theme-slider'></span>
         </label>
         {" "}
-        {themeName === 'dark' ? <Brightness2Icon /> : <WbSunnyRoundedIcon style={{color:'F99245'}}/>}
+        {themeName === 'dark' ? <Brightness2Icon /> : <WbSunnyRoundedIcon style={{color:'#ac292e'}}/>}
       </div>
 
       <button
