@@ -1,3 +1,10 @@
+import { SiJavascript } from "react-icons/si";
+import { FaReact } from "react-icons/fa";
+import { SiTypescript } from "react-icons/si";
+import { FaPython } from "react-icons/fa";
+import { BiLogoFlask } from "react-icons/bi";
+import { FaJava } from "react-icons/fa";
+
 const header = {
   // all the properties are optional - can be left empty or deleted
   homepage: '#main',
@@ -58,6 +65,7 @@ const projects = [
       'This is a platform to get anime recommendation and visualize anime data',
     stack: ['React', 'Flask', 'Data Visualization', 'Restful-API'],
     sourceCode: 'https://github.com/shaikhdanialsah/Anirec-Frontend',
+    category: 'Final Year Project',
     livePreview: 'https://anirec.vercel.app/',
   },
   {
@@ -65,6 +73,7 @@ const projects = [
     description:
       'This mobile app project aims to help users to estimate their electricity bill based on current electricity rates.',
     stack: ['Java'],
+    category: 'University Project',
     sourceCode: 'https://github.com/shaikhdanialsah/myTNB',
   },
   {
@@ -73,18 +82,24 @@ const projects = [
       'A web application that sells electronic items online',
     stack: ['PHP', 'Javascript', 'HTML'],
     sourceCode: 'https://github.com/shaikhdanialsah',
-    livePreview: 'http://shoppink.infinityfreeapp.com/shoppink/index.php',
+    category: 'University Project',
   },
 ]
 
 const skills = [
+  
   <span>JavaScript</span>,
+  <div style={{fontSize:'30px'}}><SiJavascript /></div>,
   <span>TypeScript</span>,
-  <span>React</span>,
-  <span>React Native</span>,
+  <div style={{fontSize:'30px'}}><SiTypescript /></div>,
+  <span>React & React Native</span>,
+  <div style={{fontSize:'30px'}}><FaReact /></div>,
   <span>Python</span>,
+  <div style={{fontSize:'30px'}}><FaPython /></div>,
   <span>Flask</span>,
+  <div style={{fontSize:'30px'}}><BiLogoFlask /></div>,
   <span>Java</span>,
+  <div style={{fontSize:'30px'}}><FaJava /></div>,
 ]
 
 const contact = {

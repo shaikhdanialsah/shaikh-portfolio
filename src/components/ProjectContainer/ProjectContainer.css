@@ -36,3 +36,10 @@
 .project .link--icon {
   margin-left: 0.5em;
 }
+
+.project__category {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  color: var(--clr-text-muted);
+}
+

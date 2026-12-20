@@ -10,7 +10,7 @@ const Projects = () => {
   return (
     <RevealSection id='projects' className='section projects'>
       <div className='projects__header'>
-        <h2 className='section__title'>Personal Projects</h2>
+        <h2 className='section__title'>Projects</h2>
       </div>
 
       <div className='projects__grid'>

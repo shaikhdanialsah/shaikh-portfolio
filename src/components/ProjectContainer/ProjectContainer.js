@@ -18,6 +18,8 @@ const ProjectContainer = ({ project }) => (
       </ul>
     )}
 
+    <p className='project__category'>Category: {project.category}</p>
+
     {project.sourceCode && (
       <a
         href={project.sourceCode}
