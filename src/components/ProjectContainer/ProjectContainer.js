@@ -4,14 +4,14 @@ import LaunchIcon from '@mui/icons-material/Launch'
 import './ProjectContainer.css'
 
 const ProjectContainer = ({ project }) => (
-  <div className='project' style={{maxWidth:'350px', minWidth:'350px'}}>
+  <div className='project'>
     <h3>{project.name}</h3>
 
     <p className='project__description'>{project.description}</p>
     {project.stack && (
       <ul className='project__stack'>
         {project.stack.map((item) => (
-          <li key={uniqid()} className='project__stack-item' style={{border:'2px solid var(--clr-primary)',padding:'3px', borderRadius:'5px', color:'var(--clr-primary)'}}>
+          <li key={uniqid()} className='project__stack-item'>
             {item}
           </li>
         ))}

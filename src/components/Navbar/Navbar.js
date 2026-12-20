@@ -1,62 +1,46 @@
-import { useContext, useState } from 'react'
+import { useContext, useRef, useState } from 'react'
 import Brightness2Icon from '@mui/icons-material/Brightness2'
 import WbSunnyRoundedIcon from '@mui/icons-material/WbSunnyRounded'
 import MenuIcon from '@mui/icons-material/Menu'
 import CloseIcon from '@mui/icons-material/Close'
-import Snackbar from '@mui/material/Snackbar'
-import Alert from '@mui/material/Alert'
 import { ThemeContext } from '../../contexts/theme'
-import { projects, skills } from '../../portfolio'
+import { education, experience, projects, skills } from '../../portfolio'
 import './Navbar.css'
 
 const Navbar = () => {
   const [{ themeName, toggleTheme }] = useContext(ThemeContext)
   const [showNavList, setShowNavList] = useState(false)
-  const [snackbarOpen, setSnackbarOpen] = useState(false)
-
-  const toggleNavList = () => setShowNavList(!showNavList)
-
-  const handleThemeToggle = () => {
-    setSnackbarOpen(false) // Close snackbar if it's open
-    toggleTheme() // Toggle the theme
-    setTimeout(() => {
-      setSnackbarOpen(true) // Reopen snackbar after theme toggle
-    }, 0) // Open Snackbar after a short delay
-  }
-
-  const handleSnackbarClose = () => {
-    setSnackbarOpen(false)
-  }
+  const menuButton = useRef(null)
+  const sections = [
+    experience.length > 0 && 'Experience',
+    education.length > 0 && 'Education',
+    skills.length > 0 && 'Skills',
+    projects.length > 0 && 'Projects',
+    'Connect',
+  ].filter(Boolean)
 
   return (
-    <nav className='center nav'>
-      <ul
-        style={{ display: showNavList ? 'flex' : null }}
-        className='nav__list'
-      >
-        {projects.length ? (
-          <li className='nav__list-item'>
-            <a
-              href='#projects'
-              onClick={toggleNavList}
-              className='link link--nav'
-            >
-              Projects
+    <nav className='center nav' aria-label='Portfolio sections'
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setShowNavList(false)
+      }}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape' && showNavList) {
+          setShowNavList(false)
+          menuButton.current.focus()
+        }
+      }}
+    >
+      
+      <ul id='section-links' className={`nav__list${showNavList ? ' nav__list--open' : ''}`}>
+        {sections.map(label => (
+          <li className='nav__list-item' key={label}>
+            <a href={`#${label.toLowerCase()}`} className='link link--nav'
+              onClick={() => setShowNavList(false)}>
+              {label}
             </a>
           </li>
-        ) : null}
-
-        {skills.length ? (
-          <li className='nav__list-item'>
-            <a
-              href='#skills'
-              onClick={toggleNavList}
-              className='link link--nav'
-            >
-              Skills
-            </a>
-          </li>
-        ) : null}
+        ))}
       </ul>
 
       <div className='theme-switch'>
@@ -64,7 +48,7 @@ const Navbar = () => {
           type='checkbox' 
           id='theme-toggle' 
           className='theme-switch-input' 
-          onChange={handleThemeToggle} 
+          onChange={toggleTheme}
           checked={themeName === 'dark'} 
           aria-label='toggle theme'
         />
@@ -78,24 +62,17 @@ const Navbar = () => {
       </div>
 
       <button
+        ref={menuButton}
         type='button'
-        onClick={toggleNavList}
         className='btn btn--icon nav__hamburger'
-        aria-label='toggle navigation'
+        aria-label='Section menu'
+        aria-controls='section-links'
+        aria-expanded={showNavList}
+        onClick={() => setShowNavList(open => !open)}
       >
         {showNavList ? <CloseIcon /> : <MenuIcon />}
       </button>
 
-      <Snackbar
-        open={snackbarOpen}
-        autoHideDuration={800} // Snackbar hides after 3 seconds
-        onClose={handleSnackbarClose}
-        anchorOrigin={{ vertical: 'top', horizontal: 'center'}}
-      >
-        <Alert onClose={handleSnackbarClose} severity="info" sx={{ width: '100%' }} color="success">
-          {themeName === 'dark' ? 'Dark theme is enabled' : 'Light theme is enabled'}
-        </Alert>
-      </Snackbar>
     </nav>
   )
 }

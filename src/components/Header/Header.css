@@ -1,13 +1,26 @@
+.app {
+  --header-height: 5rem;
+}
+
 .header {
-  height: 8em;
-  max-width: 1100px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--header-height);
+  background-color: var(--clr-bg);
+  border-bottom: 1px solid var(--clr-border);
   width: 95%;
   margin: 0 auto;
   justify-content: space-between;
 }
 
+#main,
+main section[id] {
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+}
+
 @media (max-width: 600px) {
-  .header {
-    height: 6em;
+  .app {
+    --header-height: 4rem;
   }
 }

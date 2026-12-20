@@ -6,9 +6,9 @@ function Type() {
     <Typewriter
       options={{
         strings: [
-          'IT Student',
+          'Frontend Developer',
           'Tech Enthusiast',
-          'Final Year Student'
+          'Gamer'
         ],
         autoStart: true,
         loop: true,

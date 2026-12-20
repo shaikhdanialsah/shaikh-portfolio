@@ -1,15 +1,15 @@
 .project {
-  padding: 2em;
-  margin: 0 auto;
+  padding: 1.6em;
+  background-color: var(--clr-bg-alt);
   text-align: center;
   box-shadow: var(--shadow);
-  transition: transform 0.2s linear;
-  border: 2px solid;
-  border-radius: 20px;
+  transition: border-color 0.2s ease;
+  border: 1px solid var(--clr-border);
+  border-radius: 14px;
 }
 
 .project:hover {
-  transform: translateY(-7px);
+  border-color: var(--clr-primary);
 }
 
 .project__description {
@@ -24,10 +24,13 @@
 }
 
 .project__stack-item {
-  margin: 0.5em;
+  margin: 0.25em;
+  padding: 0.25em 0.75em;
+  border-radius: 999px;
+  background-color: var(--clr-tag);
   font-weight: 500;
   font-size: 0.8rem;
-  color: var(--clr-fg-alt);
+  color: var(--clr-primary);
 }
 
 .project .link--icon {

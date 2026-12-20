@@ -1,14 +1,11 @@
+import { about } from '../../portfolio'
 import './Footer.css'
 
 const Footer = () => (
   <footer className='footer'>
-    <a
-      href='https://github.com/shaikhdanialsah'
-      className='link footer__link'
-      target='_blank'
-    >
-      Created By Shaikh Danial
-    </a>
+    <p className='footer__credit'>
+      &copy; {new Date().getFullYear()} &middot; Created by {about.name}
+    </p>
   </footer>
 )
 

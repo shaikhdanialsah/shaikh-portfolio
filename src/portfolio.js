@@ -1,14 +1,20 @@
+import GitHubIcon from '@mui/icons-material/GitHub';
+
 const header = {
   // all the properties are optional - can be left empty or deleted
-  homepage: 'https://github.com/shaikhdanialsah',
-  title: 'shaikhdanial',
+  homepage: '#main',
+  title: 'shaikhdanial_',
 }
 
 const about = {
   // all the properties are optional - can be left empty or deleted
   name: 'Shaikh Danial',
-  description:
-    'I am a tech-driven final-year IT student passionate about web development, currently delving into React and Flask technologies.',
+  highlights: [
+    'Studied Information Technology',
+    'Software engineer at Penril Datability',
+    'Builds web apps with React and Flask',
+    'Practical and detail-oriented',
+  ],
   resume: 'https://drive.google.com/file/d/1JB1EGES05aQA1-rZEY_-a873_OhJZKoc/view',
   social: {
     linkedin: 'https://www.linkedin.com/in/shaikh-danial-shaikh-abdul-halim/',
@@ -16,6 +22,30 @@ const about = {
   },
   contact:'https://wa.me/+60193409508'
 }
+
+const experience = [
+  // experience can be added or removed
+  // if there are no entries, Experience section won't show up
+  // logo is optional - a path/URL to an image, otherwise the company initial is shown
+  {
+    role: 'Software Engineer',
+    company: 'Penril Datability',
+    start: 'July 2025',
+    end: 'Present',
+    logo: '',
+  },
+  {
+    role: 'Software Engineer Intern',
+    company: 'Penril Datability',
+    start: 'March 2025',
+    end: 'June 2025',
+    logo: '',
+  }
+]
+
+const education = [
+  { program: 'Information Technology', institution: '', period: '' },
+]
 
 const projects = [
   // projects can be added an removed
@@ -48,15 +78,12 @@ const projects = [
 const skills = [
   // skills can be added or removed
   // if there are no skills, Skills section won't show up
-  'HTML',
-  'CSS',
-  'JavaScript',
-  'React',
-  'Python',
-  'Flask',
-  'PHP',
-  'Git',
-  'Restful-API'
+  <span><GitHubIcon style={{fontSize:'30px'}}/></span>,
+  <span>JavaScript</span>,
+  <span>React</span>,
+  <span>Python</span>,
+  <span>Flask</span>,
+  <span>Java</span>
 ]
 
 const contact = {
@@ -64,4 +91,4 @@ const contact = {
   email: 'shaikhdanial02@gmail.com',
 }
 
-export { header, about, projects, skills, contact }
+export { header, about, experience, education, projects, skills, contact }
