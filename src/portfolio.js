@@ -48,8 +48,6 @@ const education = [
 ]
 
 const projects = [
-  // projects can be added an removed
-  // if there are no projects, Projects section won't show up
   {
     name: 'AniRec+',
     description:
@@ -76,9 +74,6 @@ const projects = [
 ]
 
 const skills = [
-  // skills can be added or removed
-  // if there are no skills, Skills section won't show up
-  <span><GitHubIcon style={{fontSize:'30px'}}/></span>,
   <span>JavaScript</span>,
   <span>React</span>,
   <span>Python</span>,
@@ -87,7 +82,6 @@ const skills = [
 ]
 
 const contact = {
-  // email is optional - if left empty Contact section won't show up
   email: 'shaikhdanial02@gmail.com',
 }
 
