@@ -4,7 +4,7 @@ import './Contact.css'
 import RevealSection from '../RevealSection'
 
 const Contact = () => {
-  const { name, role, resume, social, contact } = about;
+  const { social } = about;
 
   return (
     <RevealSection id='connect' className='about center'>
@@ -23,6 +23,7 @@ const Contact = () => {
                   aria-label='github'
                   className='link--icon'
                   target='_blank'
+                  rel='noreferrer'
                 >
                   <FaGithub size={40} aria-hidden='true' />
                 </a>
@@ -34,6 +35,7 @@ const Contact = () => {
                   aria-label='linkedin'
                   className='link--icon'
                   target='_blank'
+                  rel='noreferrer'
                 >
                   <FaLinkedin size={40} aria-hidden='true' />
                 </a>

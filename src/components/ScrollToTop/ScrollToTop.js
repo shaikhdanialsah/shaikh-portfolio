@@ -15,7 +15,7 @@ const ScrollToTop = () => {
 
   return isVisible ? (
     <div className='scroll-top'>
-      <a href='#' aria-label='top'>
+      <a href='#about' aria-label='top'>
         <MdArrowUpward size={35} aria-hidden='true' />
       </a>
     </div>
