@@ -38,6 +38,10 @@
 }
 
 @media (max-width: 600px) {
+  .about h1 {
+    font-size: clamp(1.25rem, 7.5vw, 2.6rem);
+  }
+
   .app .about {
     align-items: center;
     margin-top: 2em;
