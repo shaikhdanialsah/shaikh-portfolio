@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/shaikh-portfolio/static/css/main.472a4140.css",
-    "main.js": "/shaikh-portfolio/static/js/main.7ea0a20a.js",
+    "main.css": "/shaikh-portfolio/static/css/main.4b994037.css",
+    "main.js": "/shaikh-portfolio/static/js/main.5cdfdc0f.js",
     "index.html": "/shaikh-portfolio/index.html",
-    "main.472a4140.css.map": "/shaikh-portfolio/static/css/main.472a4140.css.map",
-    "main.7ea0a20a.js.map": "/shaikh-portfolio/static/js/main.7ea0a20a.js.map"
+    "main.4b994037.css.map": "/shaikh-portfolio/static/css/main.4b994037.css.map",
+    "main.5cdfdc0f.js.map": "/shaikh-portfolio/static/js/main.5cdfdc0f.js.map"
   },
   "entrypoints": [
-    "static/css/main.472a4140.css",
-    "static/js/main.7ea0a20a.js"
+    "static/css/main.4b994037.css",
+    "static/js/main.5cdfdc0f.js"
   ]
 }
