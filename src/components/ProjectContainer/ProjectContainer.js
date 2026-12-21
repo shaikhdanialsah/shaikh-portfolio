@@ -1,24 +1,22 @@
-import uniqid from 'uniqid'
 import { FaGithub } from 'react-icons/fa'
 import { MdLaunch } from 'react-icons/md'
 import './ProjectContainer.css'
 
 const ProjectContainer = ({ project }) => (
-  <div className='project'>
-    <h3>{project.name}</h3>
+  <li className='experience__item project'>
+    <h3 className='experience__role'>{project.name}</h3>
+    <p className='experience__company'>Category: {project.category}</p>
 
     <p className='project__description'>{project.description}</p>
     {project.stack && (
       <ul className='project__stack'>
         {project.stack.map((item) => (
-          <li key={uniqid()} className='project__stack-item'>
+          <li key={item} className='project__stack-item'>
             {item}
           </li>
         ))}
       </ul>
     )}
-
-    <p className='project__category'>Category: {project.category}</p>
 
     {project.sourceCode && (
       <a
@@ -39,7 +37,7 @@ const ProjectContainer = ({ project }) => (
         <MdLaunch size={24} aria-hidden='true' />
       </a>
     )}
-  </div>
+  </li>
 )
 
 export default ProjectContainer

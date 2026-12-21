@@ -1,7 +1,7 @@
-import uniqid from 'uniqid'
 import { projects } from '../../portfolio'
 import ProjectContainer from '../ProjectContainer/ProjectContainer'
 import RevealSection from '../RevealSection'
+import '../Experience/Experience.css'
 import './Projects.css'
 
 const Projects = () => {
@@ -9,15 +9,12 @@ const Projects = () => {
 
   return (
     <RevealSection id='projects' className='section projects'>
-      <div className='projects__header'>
-        <h2 className='section__title'>Projects</h2>
-      </div>
-
-      <div className='projects__grid'>
+      <h2 className='section__title'>Projects</h2>
+      <ul className='experience__list'>
         {projects.map((project) => (
-          <ProjectContainer key={uniqid()} project={project} />
+          <ProjectContainer key={project.name} project={project} />
         ))}
-      </div>
+      </ul>
     </RevealSection>
   )
 }

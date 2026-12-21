@@ -1,15 +1,3 @@
-.skilss_header{
-  border-bottom: 1px solid rgba(127, 127, 127, 0.3);
-}
-.skills__list {
-  padding-top: 2.5em;
-  width: 95%;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.skills__list-item {
-  margin: 0.5em;
+.skills .experience__item {
+  grid-template-columns: auto 1fr;
 }

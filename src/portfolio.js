@@ -87,20 +87,15 @@ const projects = [
 ]
 
 const skills = [
-  
-  <span>JavaScript</span>,
-  <div style={{fontSize:'30px'}}><SiJavascript /></div>,
-  <span>TypeScript</span>,
-  <div style={{fontSize:'30px'}}><SiTypescript /></div>,
-  <span>React & React Native</span>,
-  <div style={{fontSize:'30px'}}><FaReact /></div>,
-  <span>Python</span>,
-  <div style={{fontSize:'30px'}}><FaPython /></div>,
-  <span>Flask</span>,
-  <div style={{fontSize:'30px'}}><BiLogoFlask /></div>,
-  <span>Java</span>,
-  <div style={{fontSize:'30px'}}><FaJava /></div>,
+  {skill: 'JavaScript', icon: <SiJavascript />},
+  {skill: 'TypeScript', icon: <SiTypescript />},
+  {skill: 'React & React Native', icon: <FaReact />},
+  {skill: 'Python', icon: <FaPython />},
+  {skill: 'Flask', icon: <BiLogoFlask />},
+  {skill: 'Java', icon: <FaJava />},
 ]
+  
+  
 
 const contact = {
   email: 'shaikhdanial02@gmail.com',
